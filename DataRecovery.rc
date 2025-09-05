@@ -1,0 +1,315 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// âpåÍ (ïƒçë) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\DataRecovery.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 214, 132
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "DataRecovery"
+FONT 10, "MS UI Gothic", 700, 0, 0x0
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "DataRecovery  v 2.4.8",IDC_APPVERSION,38,20,84,8,SS_NOPREFIX
+    LTEXT           "by TOKIWA(C) 2025",IDC_TOKIWA,34,91,71,8
+    PUSHBUTTON      "OK",IDOK,157,7,50,14,WS_GROUP
+    LTEXT           "https://tokiwa.qc-plus.jp/tokiwa/EN/dr.html",IDC_URL,46,101,148,8,SS_NOTIFY
+    LTEXT           "Quickly undelete and recover files and folders which have been deleted or even shift-deleted from local or removable drives.\n\nFAT12,FAT16,FAT32 and NTFS are supported.",IDC_DESCRIPTION,29,40,164,44
+END
+
+IDD_DATARECOVERY_DIALOG DIALOGEX 0, 0, 398, 267
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "DataRecovery"
+FONT 10, "MS UI Gothic", 700, 0, 0x80
+BEGIN
+    CONTROL         "Tree1",IDC_TREDISKS,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | TVS_SHOWSELALWAYS | TVS_FULLROWSELECT | WS_BORDER | WS_TABSTOP,4,32,88,87,WS_EX_STATICEDGE
+    DEFPUSHBUTTON   "&Scan",IDC_BTNSCAN,4,12,88,15
+    EDITTEXT        IDC_EDITFILENAME,8,143,80,14,ES_AUTOHSCROLL,WS_EX_STATICEDGE
+    PUSHBUTTON      "&Recover",IDC_BTNDATARECOVERY,3,243,90,15
+    PUSHBUTTON      "&Wipe",IDC_BTNDELETE,41,211,51,15
+    CONTROL         "List1",IDC_LSTFILES,"SysListView32",LVS_REPORT | LVS_SHOWSELALWAYS | LVS_SHAREIMAGELISTS | LVS_EDITLABELS | WS_BORDER,97,32,293,206
+    RTEXT           "Found",IDC_LBLDELFILES,323,246,21,8
+    EDITTEXT        IDC_EDTDELFILES,348,245,41,12,ES_RIGHT | ES_AUTOHSCROLL | ES_READONLY | ES_NUMBER | NOT WS_BORDER | NOT WS_TABSTOP,WS_EX_STATICEDGE
+    CTEXT           "all/part of the file name",IDC_LBL_PFN,7,159,83,8
+    CONTROL         "",IDC_PROGSEARCH,"msctls_progress32",WS_BORDER,97,13,292,13
+    CONTROL         "",IDC_PROGDATARECOVERY,"msctls_progress32",WS_BORDER,97,244,223,14
+    EDITTEXT        IDC_EDTTOTFILES,291,0,45,12,ES_RIGHT | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER
+    EDITTEXT        IDC_EDTTOTALCLUSTERS,351,0,36,12,ES_RIGHT | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER
+    EDITTEXT        IDC_EDTSLASH,342,0,7,12,ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER
+    GROUPBOX        "Scan Filter",IDC_GROUP_SF,5,129,86,45,BS_CENTER
+END
+
+IDD_LOADMFT DIALOGEX 0, 0, 129, 44
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CAPTION
+CAPTION "Please wait..."
+FONT 8, "MS UI Gothic", 700, 0, 0x80
+BEGIN
+    LTEXT           "Busy loading MFT...",IDC_WAITMSG,19,11,90,19
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,4,8,0
+ PRODUCTVERSION 2,4,8,0
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "Undelete accidentally deleted files even from recycle bin."
+            VALUE "CompanyName", "TOKIWA"
+            VALUE "FileDescription", "DataRecovery "
+            VALUE "FileVersion", "2.4.8.0"
+            VALUE "InternalName", "DataRecovery"
+            VALUE "LegalCopyright", "Copyright (C) 2025 TOKIWA"
+            VALUE "OriginalFilename", "DataRecovery.EXE"
+            VALUE "ProductName", "DataRecovery Application"
+            VALUE "ProductVersion", "2.4.8.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 207
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 124
+    END
+
+    IDD_DATARECOVERY_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 396
+    END
+
+    IDD_LOADMFT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 122
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 37
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\DataRecovery.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_RENAME MENU
+BEGIN
+    POPUP "rename"
+    BEGIN
+        MENUITEM "rename",                      ID_RENAME_RENAME
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_ABOUTBOX AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "&Version Info"
+    IDS_CHANGEFOLDERMSG     "Warning!\n\nPlease select diferent location to store recovered data!\n\nIMPORTANT: Storage of recovered items in the same drive(as the one where they are deleted from) may lead to parmanent data loss.\nAre you sure you want to proceed anyway?\n\n NOTE: It is strongly recommended to select CANCEL and select diferent location."
+    IDS_BTNSCAN             "&Scan"
+    IDS_BTNRECOVERY         "&Recover"
+    IDS_STATIC_PFN          "all/part of the name"
+    IDS_STATIC_DF           "Found"
+    IDS_CLM_FILE            "File"
+    IDS_CLM_FOLDER          "Folder"
+    IDS_CLM_TYPE            "Type"
+    IDS_CLM_SIZE            "Size"
+    IDS_CLM_MODIFIED        "Last Modification"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_CLM_ATTRIBUTE       "Attribute"
+    IDS_TREE_DRIVE          "Drive"
+    IDS_BTNSTOPPING         "Stopping"
+    IDS_BTNCANCEL           "&Cancel"
+    IDS_MSG_WHERE_TO_RECOVER 
+                            "Select suitable location to store recovered data. \n\nPossibly NOT IN THE SAME DRIVE as the target data."
+    IDS_MSG_SELECT_DRIVE    "First select drive to scan!"
+    IDS_MSG_SELECT_FILE     "First select item(s) to recover!"
+    IDS_ERRMSG_READ_ROOTDIR "Could not read RootDirectory!"
+    IDS_ERRMSG_READ_DIRECTORY "Could not read each directory!"
+    IDS_ABOUTBOX_TITLE      "Version Info"
+    IDS_ABOUTBOX_TOKIWA     "by TOKIWA(C) 2025"
+    IDS_WAITBOX_TITLE       "Please wait..."
+    IDS_WAITBOX_MSG1        "Busy Loading MFT...\nIt may take some time."
+    IDS_MSG_FILE_ALREADY_EXIST 
+                            "File of the same name already exists.\nAre you sure you want to overwrite it?\n"
+    IDS_ABOUTBOX_TOKIWA_URL "https://tokiwa.qc-plus.jp/tokiwa/EN/dr.html"
+    IDS_FOLDER_UNKNOWN      "<unknown>"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_MSG_UPDATE_SUCCESS  "Successfully Updated! Available next time you run it."
+    IDS_MSG_CONNECT_FAILURE "Internet Connection Failure! Try again later."
+    IDS_MSG_ALREADY_UPDATED "No Update Available"
+    IDS_MSG_RECOVERY_DONE   "Recovery completed! \n\nPlease check if recovered item(s) is intact."
+    IDS_BTNDELETE           "&Wipe"
+    IDS_MSG_SELECT_FILE_DELETE "First select item(s) to wipe!"
+    IDS_MSG_CONFIRM_DELETE  "Warning!\n\nSelected items will be deleted beyond recovery.\nAre you sure you want to proceed?"
+    IDS_MSG_MORE_SCAN       "Are all searched items on the list? \n\nIf not, please try to find them with ""Deep Scan"". \nDeep Scan takes longer time to complete but many more recoverable items will be found.\nStart Deep Scan now?"
+    IDS_ERRMSG_READ_ECLUSTER "Could not read empty clusters!"
+    IDS_ERRMSG_TOO_MUCH_MFT "MFT is too fragmented!"
+    IDS_ERRMSG_READ_BOOT_SECTOR "Could not read boot sector!"
+    IDS_ERRMSG_ALLOCATE_MFT_MEMORY "Could not allocate memory for MFT!"
+    IDS_MSG_CLOSE_ALL_FILE  "Could not wipe due to other drive access.\nClose all windows and programs which seem to access the drive and try again."
+    IDS_MSG_MORE_SCAN_NTFS  "Are all searched items on the list? \n\nIf not, please try to find them with ""Deep Scan"". \nDeep Scan takes longer time to complete but many more recoverable items will be found.\n\nStart Deep Scan now?"
+    IDS_MSG_NOT_WIPE_VISTA_SYSTEM 
+                            "On Vista/7, In order Not to destroy OS, \nyou can Not wipe any items in system drive."
+    IDS_ERRMSG_RUN_AS_ADMINISTRATOR "Run it as Adminstrator!"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_MSG_MEMORY_ALLOCATE_LIMIT 
+                            "In order to continu, scanned list must be cleared for memory allocation reason.\nSo check for item(s) on the list again.\n Do you want to contine Deep Scan?"
+    IDS_ERRMSG_UNKNOWN_FILESYSTEM "Unknown Filesystem!"
+    IDS_ERRMSG_READ_BPB     "Could not read BPB!"
+    IDS_WAITBOX_MSG2        "Busy Wiping files..."
+END
+
+#endif    // âpåÍ (ïƒçë) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\DataRecovery.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
